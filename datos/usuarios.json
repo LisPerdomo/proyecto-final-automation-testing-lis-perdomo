@@ -1,0 +1,13 @@
+
+[
+    {
+        "usuario": "standard_user",
+        "contrasena": "secret_sauce",
+        "resultado_esperado": "exito"
+    },
+    {
+        "usuario": "usuario_invalido",
+        "contrasena": "clave_incorrecta",
+        "resultado_esperado": "error"
+    }
+]
